@@ -1,0 +1,9 @@
+{
+  "name": "doclist_embedding",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "dev": "echo \"Run frontend and backend separately from their folders.\""
+  }
+}

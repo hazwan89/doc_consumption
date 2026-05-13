@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.env
+.env.local
+.DS_Store
+uploads/*
+!uploads/.gitkeep
+db/doclist.db
+frontend/node_modules
+backend/node_modules
+frontend/dist
